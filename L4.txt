@@ -1,0 +1,55 @@
+OSI Reference Model: This Only reference model for TCP/IP. OSI Have 7 layers
+
+TCP/IP: Have 4 layers
+
+OSI Reference Model 1Layers:
+
+1) Application Layer: Show data on interface. Protocols e.g. FTP, HTTPS,HTTP,SMTP,DNS etc.
+
+2) Presentation Layer: Data Encryption, Data Conversion e.g. SSL/TLS, PNG, JPEG etc.
+
+3) Session Layer: Manage and maintain sessions. e.g. NETBOIS,RPC etc.
+
+4) Transport Layer: This is Heart of OSI
+Model. Is Manage How Data transfer. Its have two Protocols. TCP, UDP.
+
+TCP: Acknowledgment and transfer data after handshake between client and server. This is slow but reliable. e.g. work file sending, mail sending etc.
+
+UDP: Sending data without acknowledgement and its fast and less reliable. e.g. live streaming. api management etc. 
+
+5) Networking Layer: ip and route management between client and server. find best path or route between source and destination. And Sending packets
+
+CMD Command:
+tracert: checking hope means paths
+Ping: Checking data bytes and time.
+
+6) Data Link Layer: 
+Flow Control: convert data protocol e.g. Mac Address etc.
+
+7) Physical Layer: convert data into binary how to easily convert in to binary
+
+binary base is 2
+
+19 => convert in to binary
+
+which following number required for this if required show 1 or not show 0
+
+16  8  4  2  1 
+
+1   0  0  1  1
+
+19 => 10011
+
+
+119 => convert in to binary
+
+which following number required for this if required show 1 or not show 0
+
+64 32 16  8  4  2  1 
+
+ 1  1  1  0  1  1  1
+
+19 => 1110111
+
+Assignment 
+Operating system & linux kernel, Virtualization

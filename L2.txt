@@ -1,0 +1,53 @@
+DDoS distributive denial of service.
+means down internet of target
+
+Internet work like small packets and they have information or data. and data in short form like kbs and bytes, or if we convert in to gbs and mbs also have multiple people. so is internet is crashing is called distributive denial of service (DDoS) and we successfully compromised availability. or we working for client or our client is target so protect the client with testing.
+
+-------------------------------------
+
+Advanced persistent threats (APTs)
+
+Have complete team and access sensitive information of target and funded by governments and valuable persons
+
+-------------------------------
+
+
+Ethical hacking lifecycle
+
+Reconnaissance: getting information about target and information.
+
+Scanning: filter and sort related information.
+
+Vulnerability: finding loop hole in related information.
+
+Exploitation: gain access of target data with out authorization with vulnerability.
+
+Post Exploitation: gain access of high privilege user like admin, root, etc. and targeted system successful fully accessible
+
+
+Reporting: collect every information and send to client as a report
+
+-------------------------------
+
+-------------------------------------
+Red Team      -    Blue Team
+-------------------------------------
+Pentesting         Security Operations 
+
+-------------------------------------
+
+Firewall:
+
+ACL => access control list
+
+outbound = block any Ip or URL like youtube.
+
+inbound = block threat for server.
+
+--------------------------
+
+Research work
+•Authentication and Authorization
+•Session Management
+•Data Encryption and Secure Communication
+

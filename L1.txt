@@ -1,0 +1,30 @@
+Vulnerability = weakness
+
+Ethical hacking
+
+Penetration testing = pentest
+
+Security Operations center = SOC
+
+Two Types of team 
+
+Red Team (Penetration testing):
+hack the system and find loop holes to secure data
+
+Blue Team (Security Operations center):
+Working or fix loops hole whats given by red team 
+
+CIA tried:
+CIA Stand For: Confidential Intigrity Availablity
+Types of Data
+
+Confidential: Personal and private data.
+Intigrity: Discussion between preson.
+Availablity: Any work or progress like wifi.
+
+
+--------------------------------------
+
+Malware Attack: Malicious software designed to infiltrate, damage, or gain unauthorized access to computer systems and data
+
+
